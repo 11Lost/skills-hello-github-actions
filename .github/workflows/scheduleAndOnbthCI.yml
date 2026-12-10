@@ -29,7 +29,8 @@ jobs:
       - name: Run a multi-line script
         run: |
           echo Add other actions to build,
-          echo test, and deploy your project.
+          echo test, and deploy your project
+          echo "Deploying to production server on branch $GITHUB_REF".
   upload:
     runs-on: ubuntu-latest
 
