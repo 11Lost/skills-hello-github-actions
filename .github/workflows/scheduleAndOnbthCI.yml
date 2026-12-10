@@ -30,7 +30,7 @@ jobs:
         run: |
           echo Add other actions to build,
           echo test, and deploy your project
-          echo "Deploying to production server on branch $GITHUB_REF".
+          echo "Deploying to production server on branch $First_Name".
   upload:
     runs-on: ubuntu-latest
 
